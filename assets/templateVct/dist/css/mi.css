@@ -1,0 +1,172 @@
+.direct-chat-warning .right > .direct-chat-text {
+    background: #e4142a !important;
+    border-color: #e4142a !important;
+}
+
+.direct-chat-warning .right > .direct-chat-text:after,
+.direct-chat-warning .right > .direct-chat-text:before {
+    border-left-color: #e4142a !important;
+}
+
+.products-list > .item {
+    background: transparent;
+}
+
+.skin-red a,
+.skin-red a:hover,
+.skin-red a:focus {
+    color: white;
+}
+
+.product-img {
+    cursor: pointer;
+}
+
+.btn:not(.btn-raised):not(.btn-link):focus,
+.btn:not(.btn-raised):not(.btn-link):hover,
+.input-group-btn .btn:not(.btn-raised):not(.btn-link):focus,
+.input-group-btn .btn:not(.btn-raised):not(.btn-link) {
+    background-color: rgba(153, 153, 153, 0.2) !important;
+    color: #e4142a;
+}
+
+a,
+a:focus,
+a:hover {
+    color: #6b0e1e;
+}
+.control-sidebar-heading {
+    padding: 0px !important;
+    margin: 5px;
+}
+
+.content-wrapper,
+.right-side {
+    background-color: white;
+}
+
+.control-sidebar-menu > li {
+    border-bottom: 1px solid #f4f4f4;
+}
+
+/* .form-group.is-focused.form-control{
+    background-image: -webkit-linear-gradient(left, #6B0E1E, #E4142A, #6B0E1E) !important;
+} */
+/* .mini-diap.active,
+.mini-diap:hover {
+    background: rgb(244, 67, 54, 0.2) !important;
+} */
+
+.content-diapositiva:hover {
+    background: rgb(244, 67, 54, 0.2) !important;
+}
+
+.content-diapositiva-active {
+    background: rgb(76, 175, 80, 0.2) !important;
+}
+
+/* .mini-diap.active.green {
+    background: rgb(76, 175, 80, 0.2) !important;
+} */
+
+.mini-diap {
+    cursor: pointer;
+}
+
+.ver:hover {
+    text-decoration: underline;
+}
+
+.direct-chat-messages {
+    height: 315px !important;
+}
+
+.box-footer {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.form-group {
+    padding-bottom: 0px;
+}
+
+.box .box-footer .input-group {
+    margin-top: 8px;
+}
+
+.input-group-btn .btn {
+    margin: 0px !important;
+    background-color: transparent !important;
+}
+
+.input-group-btn .btn:not(.btn-raised):not(.btn-link) {
+    background-color: transparent !important;
+}
+
+.input-group-btn .btn:not(.btn-raised):not(.btn-link):hover {
+    background-color: rgba(153, 153, 153, 0.2) !important;
+}
+
+#camaras > ul > li {
+    display: inline-block !important;
+    border-radius: 5px;
+    width: 100%;
+    margin: 0px;
+    margin-bottom: 5px;
+    overflow-y: hidden;
+}
+
+.OT_publisher,
+.OT_subscriber {
+    margin-bottom: 5px;
+}
+#alumno {
+    margin: 0px;
+    margin-bottom: 5px;
+    height: 150px;
+}
+
+#profesor {
+    display: none;
+    margin: 0px;
+    margin-bottom: 5px;
+    height: 150px;
+}
+
+#levantarMano {
+    cursor: pointer;
+}
+
+.radio input[type="radio"]:checked ~ .check,
+label.radio-inline input[type="radio"]:checked ~ .check {
+    background-color: #4caf50;
+}
+
+.radio input[type="radio"]:checked ~ .circle,
+label.radio-inline input[type="radio"]:checked ~ .circle {
+    border-color: #4caf50;
+}
+
+#finAlumnoTransmisor {
+    cursor: pointer;
+}
+
+.OT_publisher,
+.OT_subscriber {
+    display: inline-block !important;
+    width: 50% !important;
+}
+
+#alumno {
+    overflow: auto;
+    white-space: nowrap;
+}
+
+.contenedor {
+    overflow: auto;
+    white-space: nowrap;
+}
+
+#mensajes_nuevos {
+    cursor: pointer;
+}

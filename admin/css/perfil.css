@@ -1,0 +1,92 @@
+        .ui-slider-wrap {
+          padding: 0px !important;
+        }
+
+        .ui-slider .ui-slider-handle {
+          width: 1em;
+          height: 1em;
+        }
+
+        .ui-slider-wrap .ui-slider-horizontal .ui-slider-handle {
+          top: -3px;
+        }
+
+        /* Estilos para el botón de observaciones */
+        .btn-observaciones {
+          background: linear-gradient(135deg, #bd272c 0%, #c0392b 100%);
+          border: none;
+          color: white;
+          transition: all 0.3s ease;
+          box-shadow: 0 2px 8px 0 rgba(231, 76, 60, 0.3);
+          font-size: 12px;
+          padding: 6px 12px;
+        }
+
+        .btn-observaciones:hover {
+          transform: translateY(-1px);
+          box-shadow: 0 4px 12px 0 rgba(231, 76, 60, 0.5);
+          color: white;
+        }
+
+        .btn-observaciones:focus {
+          color: white;
+          outline: none;
+        }
+
+        .btn-observaciones.btn-sm {
+          font-size: 11px;
+          padding: 5px 10px;
+          border-radius: 4px;
+        }
+
+        /* Estilos para el modal */
+        .modal-content {
+          border-radius: 10px;
+          border: none;
+          box-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
+        }
+
+        .modal-header {
+          border-radius: 10px 10px 0 0;
+          border-bottom: none;
+        }
+
+        .observacion-item .panel {
+          border-left: 4px solid #e74c3c;
+          margin-bottom: 10px;
+          transition: all 0.3s ease;
+        }
+
+        .observacion-item .panel:hover {
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .observacion-item .panel-body {
+          padding: 15px;
+        }
+
+        .btn-eliminar {
+          margin-top: 5px;
+        }
+
+        .observacion-texto {
+          margin-bottom: 10px;
+          line-height: 1.4;
+        }
+
+        /* Animación para nuevas observaciones */
+        .nueva-observacion {
+          animation: slideInDown 0.5s ease-in-out;
+        }
+
+        @keyframes slideInDown {
+          from {
+            opacity: 0;
+            transform: translateY(-20px);
+          }
+
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }

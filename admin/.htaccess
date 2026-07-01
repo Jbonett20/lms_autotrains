@@ -1,0 +1,21 @@
+#Options -Indexes
+#RewriteEngine On
+#RewriteRule recordar_pss.html recordar_pss.php
+#RewriteRule recordar_pss.htm recordar_pss.php
+#RewriteRule recordar_pss recordar_pss.php
+#RewriteRule login.html login.php
+#RewriteRule login.htm login.php
+#RewriteRule login login.php
+
+#RewriteEngine On 
+#RewriteCond %{SERVER_PORT} 80 
+#RewriteCond %{REQUEST_URI} admin 
+#ErrorDocument 404 https://autotrainacademy.com/admin/error.php
+
+#RewriteCond %{HTTPS} !=on
+#RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
+#Header always set Content-Security-Policy "upgrade-insecure-requests;"
+
+## Quitar el www del nombre de dominio  
+#RewriteCond %{HTTP_HOST} ^www\.autotrainacademy\.com$ [NC]  
+#RewriteRule ^(.*)$ https://autotrainacademy.com/$1 [R=301,QSA,L]  

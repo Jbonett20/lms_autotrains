@@ -1,0 +1,18 @@
+# Protección del directorio de archivos de empleados
+# Solo permitir acceso a imágenes y PDFs, no a scripts PHP
+
+# Deshabilitar ejecución de PHP
+php_flag engine off
+
+# Prevenir listado de directorios
+Options -Indexes
+
+# Denegar todo por defecto
+Order Deny,Allow
+Deny from all
+
+# EXCEPTO: Permitir solo imágenes y PDFs
+<FilesMatch "\.(jpg|jpeg|png|gif|pdf)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>

@@ -1,0 +1,412 @@
+/**
+ * Estilos personalizados para el módulo CRM
+ * Mantiene la coherencia con el diseño de LUDUS LMS
+ */
+
+/* ========== ESTILOS GENERALES ========== */
+.crm-container {
+    padding: 0;
+}
+
+/* ========== TABLA CRM ========== */
+#tablaCRM {
+    width: 100% !important;
+    border-collapse: collapse;
+}
+
+#tablaCRM thead th {
+    background-color: #bd272c !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    text-align: center !important;
+    padding: 12px 8px !important;
+    border: 1px solid #a32227 !important;
+    font-size: 12px;
+    vertical-align: middle !important;
+}
+
+/* Eliminar iconos de ordenamiento en columnas no ordenables */
+#tablaCRM thead th.sorting_disabled {
+    cursor: default !important;
+    background-image: none !important;
+}
+
+#tablaCRM thead th.sorting_disabled:hover {
+    cursor: default !important;
+}
+
+#tablaCRM tbody td {
+    text-align: center !important;
+    vertical-align: middle !important;
+    padding: 8px !important;
+    font-size: 13px;
+    border: 1px solid #ddd !important;
+}
+
+#tablaCRM tbody tr:hover {
+    background-color: #f5f5f5 !important;
+}
+
+#tablaCRM tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* ========== BADGES Y ETIQUETAS ========== */
+.badge-nuevo {
+    background-color: #28a745;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-contactado {
+    background-color: #6c757d;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-seguimiento {
+    background-color: #f0ad4e;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-calificado {
+    background-color: #5bc0de;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-cerrado {
+    background-color: #28a745;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-perdido {
+    background-color: #d9534f;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* ========== BOTONES DE ACCIÓN ========== */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: nowrap;
+}
+
+.action-buttons .btn {
+    margin: 0 2px;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.action-buttons .btn i {
+    font-size: 13px;
+}
+
+/* ========== MODAL CRM ========== */
+#modalCRM .modal-dialog {
+    width: 800px;
+    max-width: 90%;
+}
+
+#modalCRM .modal-header {
+    background-color: #bd272c;
+    color: #ffffff;
+    padding: 15px 20px;
+    border-bottom: none;
+}
+
+#modalCRM .modal-header .close {
+    color: #ffffff;
+    opacity: 0.8;
+    text-shadow: none;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+#modalCRM .modal-header .close:hover {
+    opacity: 1;
+}
+
+#modalCRM .modal-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+#modalCRM .modal-body {
+    padding: 20px;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+#modalCRM .widget-body {
+    padding: 20px;
+    background: none;
+    border: none;
+}
+
+#modalCRM .control-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+    font-size: 13px;
+}
+
+#modalCRM .control-label span {
+    color: #bd272c;
+}
+
+#modalCRM .form-control {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 13px;
+    width: 100%;
+    transition: border-color 0.3s ease;
+}
+
+#modalCRM .form-control:focus {
+    border-color: #bd272c;
+    outline: none;
+    box-shadow: 0 0 5px rgba(189, 39, 44, 0.2);
+}
+
+#modalCRM select.form-control {
+    height: auto;
+    padding: 8px 12px;
+}
+
+#modalCRM textarea.form-control {
+    resize: vertical;
+    min-height: 80px;
+}
+
+#modalCRM .modal-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #e5e5e5;
+    text-align: right;
+}
+
+#modalCRM .modal-footer .btn {
+    margin-left: 8px;
+}
+
+/* ========== DATATABLES PERSONALIZACIÓN ========== */
+.dataTables_wrapper {
+    padding: 0;
+}
+
+.dataTables_length {
+    float: left;
+    margin-bottom: 15px;
+}
+
+.dataTables_length label {
+    font-weight: 600;
+    color: #333;
+}
+
+.dataTables_length select {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin: 0 8px;
+}
+
+.dataTables_filter {
+    float: right;
+    margin-bottom: 15px;
+}
+
+.dataTables_filter label {
+    font-weight: 600;
+    color: #333;
+}
+
+.dataTables_filter input {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px 12px;
+    margin-left: 8px;
+    width: 250px;
+    transition: border-color 0.3s ease;
+}
+
+.dataTables_filter input:focus {
+    border-color: #bd272c;
+    outline: none;
+    box-shadow: 0 0 5px rgba(189, 39, 44, 0.2);
+}
+
+.dataTables_info {
+    float: left;
+    padding-top: 12px;
+    font-size: 13px;
+    color: #666;
+}
+
+.dataTables_paginate {
+    float: right;
+    padding-top: 8px;
+}
+
+.dataTables_paginate .pagination {
+    margin: 0;
+}
+
+.dataTables_processing {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px 40px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    font-size: 16px;
+    font-weight: 600;
+    color: #bd272c;
+    border: 2px solid #bd272c;
+}
+
+/* ========== ESPACIADO DE FORMULARIO ========== */
+#modalCRM .row {
+    margin-bottom: 0;
+}
+
+#modalCRM .clearfix {
+    clear: both;
+}
+
+#modalCRM .col-md-4,
+#modalCRM .col-md-6,
+#modalCRM .col-md-12 {
+    padding: 0 10px;
+}
+
+/* ========== BOTÓN NUEVO CONTACTO ========== */
+.btn-nuevo-contacto {
+    background-color: #bd272c;
+    color: #ffffff;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-nuevo-contacto:hover {
+    background-color: #a32227;
+    color: #ffffff;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    #modalCRM .modal-dialog {
+        width: 95%;
+        margin: 10px auto;
+    }
+    
+    .dataTables_filter input {
+        width: 180px;
+    }
+    
+    #tablaCRM thead th {
+        font-size: 11px;
+        padding: 8px 4px !important;
+    }
+    
+    #tablaCRM tbody td {
+        font-size: 11px;
+        padding: 6px 4px !important;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+}
+
+/* ========== SWAL2 PERSONALIZACIÓN ========== */
+.swal2-popup {
+    border-radius: 8px;
+}
+
+.swal2-confirm {
+    background-color: #bd272c !important;
+    border: none;
+}
+
+.swal2-confirm:hover {
+    background-color: #a32227 !important;
+}
+
+.swal2-cancel {
+    background-color: #6c757d !important;
+}
+
+/* ========== MEJORAS VISUALES ========== */
+.widget-heading-simple .widget-head {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #bd272c;
+}
+
+.table-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+/* ========== LOADING OVERLAY ========== */
+.crm-loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9998;
+}
+
+.crm-loading .spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #bd272c;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
